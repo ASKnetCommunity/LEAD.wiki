@@ -24,7 +24,7 @@ A peer is a person, mostly from a post-conflict area, that wants to become part 
 - copy the template (see below) into the new file
 - in the issue, click on "..." (top right corner of the issue description", and click "Edit"
 - copy the information separately from the issue into the new file
-- move image from github usercontent to Lead/Assets/images/<name>/
+- move image from github usercontent to LEAD/assets/images/NAME-HERE/
     - you will need to create a new folder with the name of the new peer, and rename the image to the name of the new peer
     - write new URL into template
     
