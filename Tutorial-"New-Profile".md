@@ -31,11 +31,11 @@ A peer is a person, mostly from a post-conflict area, that wants to become part 
 
 template of the profile code:
 
-> ---
-> title:  "NAME-HERE"
-> metadate: "hide"
-> categories: [ LOCATION-HERE, SKILLS-HERE ]
-> image: "/assets/images/name/name.jpg"
-> ---
-> DESCRIPTION-HERE
+    ---
+    title:  "NAME-HERE"
+    metadate: "hide"
+    categories: [ LOCATION-HERE, SKILLS-HERE ]
+    image: "/assets/images/NAME-HERE/NAME-HERE.jpg"
+    ---
+    DESCRIPTION-HERE
 
