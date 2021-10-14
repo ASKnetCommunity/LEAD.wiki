@@ -8,6 +8,9 @@ A peer is a person, mostly from a post-conflict area, that wants to become part 
 - Sign in to Github (if you're not already logged in) or create Github profile (if not already existing)
     - this is necessary to create the LEAD profile
 - Click on "get started" next to "New Profile"
+
+  ![](https://github.com/ASKnetCommunity/LEAD/blob/main/assets/images/wiki-images/create-issue-overview.jpg)
+
 - Write your information into the fields
 - upload image
     - on a laptop/desktop computer: 
