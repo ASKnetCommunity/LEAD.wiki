@@ -1,7 +1,7 @@
 
 
 ## Input by Peer
-A peer is a person, mostly from a post-conflict area, that wants to become part of the LEAD network. If you want to create a profile, you are a peer. 
+A peer is a person, mostly from a post-conflict area, that wants to become part of the ASK network. If you want to create a profile, you are a peer. 
 
 - if you have a picture of yourself on your phone/computer, continue with next step. If not, please make a picture of yourself and store it on your phone/computer. 
 - Click link on LEAD website "Create your profile" or click [here](https://github.com/ASKnetCommunity/LEAD/issues/new/choose)
