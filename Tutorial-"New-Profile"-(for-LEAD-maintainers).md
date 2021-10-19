@@ -14,6 +14,7 @@
 - copy the rest of the information separately from the issue into the new file
     - if the contact options "facebook" or "instagram" have the full name instead of the username, look the person up on facebook/instagram and copy the username instead. Otherwise the links on the profile won't work. 
     - when copying the information about skills, keep in mind: each skill has it's own line, and it's just necessary to copy the number. If no number or 0 has been given by the peer, nothing needs to be changed. If for example **65** was given, in the respective line the part `value: '0%'}` needs to be changed to `value: '65%'}`
+    - when copying the description text, check if it is written in proper markdown (for example, between two paragraphs there always needs to be an empty line, otherwise it is shown as one paragraph without any wordwrap)
     
 
 template of the profile code:
