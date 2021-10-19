@@ -14,9 +14,36 @@
 template of the profile code:
 
     ---
+    layout: profile
     title:  "NAME-HERE"
-    metadate: "hide"
-    categories: [ LOCATION-HERE, SKILLS-HERE ]
     image: "/assets/images/NAME-HERE/NAME-HERE.jpg"
+    country: COUNTRY-HERE
+    region: REGION-HERE
+    hub: HUB-HERE
+    github: 
+    mail: 
+    facebook: 
+    instagram: 
+    telegram:
+    website: 
+    skills:
+      - {name: Github, color: '#fdb157', value: '90%'}
+    
+    
     ---
     DESCRIPTION-HERE
+
+
+
+github: bmen
+mail: bastian@bmen.cc
+facebook: 
+instagram:
+telegram: b_men
+website: https://bmen.cc
+skills:
+  - {name: Github, color: '#fdb157', value: '90%'}
+  - {name: Logo Design, color: '#9473e6', value: '60%'}
+  - {name: After Effects, color: '#bdecf6', value: '80%'}
+  - {name: Web App, color: '#ffbcaa', value: '70%'}
+---
