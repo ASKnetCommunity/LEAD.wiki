@@ -1,14 +1,18 @@
 
 ## processing by LEAD maintainer
 
-- open issue 
+- open the issue containing the new profile data
 - create a new file in LEAD/_posts/ named "year-month-day-surname-name.md", for example "2021-10-07-Timm-Wille.md"
 - copy the template (see below) into the new file
 - in the issue, click on "..." (top right corner of the issue description), and click "Edit"
-- copy the information separately from the issue into the new file
 - move image from github usercontent (link is in the issue) to LEAD/assets/images/NAME-HERE/
-    - you will need to create a new folder with the name of the new peer, and rename the image to the name of the new peer
-    - write new URL into template
+    - you will need to create a new folder with the name of the new peer. To create a new folder using the github website, you need to create a temporary file, as github doesn't show empty folders. Navigate to LEAD/assets/images/, click on "add file", and in the filed for the name of the new file, first type the name of the new peer and type the character / which will create the folder. As name for the new file you can just put "temp" (file should be deleted after the picture is uploaded). 
+    - download the image from the url provided in the issue
+    - rename the image to the name of the new peer
+    - upload it into the new folder
+    - delete the "temp" file
+    - write new image URL into template
+- copy the rest of the information separately from the issue into the new file
     
 
 template of the profile code:
