@@ -20,30 +20,27 @@ template of the profile code:
     country: COUNTRY-HERE
     region: REGION-HERE
     hub: HUB-HERE
-    github: 
     mail: 
+    phone: 
+    whatsapp: 
+    website: 
+    telegram: 
+    github: 
+    twitter: 
     facebook: 
     instagram: 
-    telegram:
-    website: 
+    mastodon: 
+    wikifab:
     skills:
-      - {name: Github, color: '#fdb157', value: '90%'}
-    
-    
+      - {name: Web, color: '#fdb157', value: '0%'}
+      - {name: Software, color: '#9473e6', value: '0%'}
+      - {name: Hardware, color: '#bdecf6', value: '0%'}
+      - {name: Community, color: '#ffbcaa', value: '0%'}
+      - {name: Organizational Development, color: '#fdb157', value: '0%'}
+      - {name: Media and Art, color: '#9473e6', value: '0%'}
+      - {name: Data Security, color: '#bdecf6', value: '0%'}
+      - {name: Open Source, color: '#ffbcaa', value: '0%'}
+      - {name: Repair, color: '#fdb157', value: '0%'}
     ---
     DESCRIPTION-HERE
 
-
-
-github: bmen
-mail: bastian@bmen.cc
-facebook: 
-instagram:
-telegram: b_men
-website: https://bmen.cc
-skills:
-  - {name: Github, color: '#fdb157', value: '90%'}
-  - {name: Logo Design, color: '#9473e6', value: '60%'}
-  - {name: After Effects, color: '#bdecf6', value: '80%'}
-  - {name: Web App, color: '#ffbcaa', value: '70%'}
----
