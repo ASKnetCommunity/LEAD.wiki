@@ -13,6 +13,7 @@
     - delete the "temp" file
     - write new image URL into template
 - copy the rest of the information separately from the issue into the new file
+    - when copying the information about skills, keep in mind: each skill has it's own line, and it's just necessary to copy the number. If no number or 0 has been given by the peer, nothing needs to be changed. If for example **65** was given, in the respective line the part `value: '0%'}` needs to be changed to `value: '65%'}`
     
 
 template of the profile code:
