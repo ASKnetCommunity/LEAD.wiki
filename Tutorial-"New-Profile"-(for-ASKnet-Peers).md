@@ -10,7 +10,7 @@ A peer is a person, mostly from a post-conflict area, that wants to become part 
     - this is necessary to create the LEAD profile
 - Click on "get started" next to "New Profile"
 
-  ![](https://github.com/ASKnetCommunity/LEAD/blob/main/assets/images/wiki-images/create-issue-overview.jpg)
+  ![](images/create-issue-overview.jpg)
 
 - Write your information into the fields
 - upload image
