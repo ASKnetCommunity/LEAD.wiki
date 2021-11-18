@@ -22,11 +22,11 @@ template of the profile code:
 
     ---
     layout: profile
-    title:  "NAME-HERE"
-    image: "/assets/images/profiles/NAME-HERE/NAME-HERE.jpg"
-    country: COUNTRY-HERE
-    region: REGION-HERE
-    hub: HUB-HERE
+    title:  "NAME_HERE"
+    image: "/assets/images/profiles/NAME_HERE/NAME_HERE.jpg"
+    country: COUNTRY_HERE
+    region: REGION_HERE
+    hub: HUB_HERE
     mail: 
     phone: 
     whatsapp: 
@@ -49,9 +49,9 @@ template of the profile code:
       - {name: Open Source, color: '#ffbcaa', value: '0%'}
       - {name: Repair, color: '#fdb157', value: '0%'}
     gallery:
-      - url: assets/images/profiles/NAME-HERE/NAME-HERE.jpg
-      - url: assets/images/profiles/NAME-HERE/NAME-HERE.jpg
-      - url: assets/images/profiles/NAME-HERE/NAME-HERE.jpg
+      - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
+      - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
+      - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
     ---
-    DESCRIPTION-HERE
+    DESCRIPTION_HERE
 
