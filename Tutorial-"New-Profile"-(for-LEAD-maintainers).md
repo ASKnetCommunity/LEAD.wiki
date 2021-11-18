@@ -13,10 +13,10 @@
     - click "Scale"
   - check if cropping is needed: go to tools > transform tools > crop
     - make sure, in the lower left part of GIMP the option "FIXED  Aspect Ratio" is selected, and the checkbox in front of it is selected
-    - in the text field below, type ´1:1.5´ (if it doesn't work, try ´1:1,5´ with a comma instead of a dot)
-    - in the picture itself, drag a box with the mouse. You can drag it as big as possible. If the box can go to the full width, but not the full height, you need to decide whether upper parts or lower parts of the image will be cropped, or a bit of both. To do that, move the box by dragging it. Only the parts inside the box will remain. When you are finished, hit the ´enter´ key
-    - save file: go to file > export as. As name, choose the name of the person in the profile, replace any blank spaces with a - (meaning a minus), and the ending of the file needs to be ´.jpg´ . Click ´export´, and in the following window click ´export´ again. 
-- upload image to ´LEAD/assets/images/profiles/NAME-HERE/´ :
+    - in the text field below, type `1:1.5` (if it doesn't work, try `1:1,5` with a comma instead of a dot)
+    - in the picture itself, drag a box with the mouse. You can drag it as big as possible. If the box can go to the full width, but not the full height, you need to decide whether upper parts or lower parts of the image will be cropped, or a bit of both. To do that, move the box by dragging it. Only the parts inside the box will remain. When you are finished, hit the `enter` key
+    - save file: go to file > export as. As name, choose the name of the person in the profile, replace any blank spaces with a - (meaning a minus), and the ending of the file needs to be `.jpg` . Click `export`, and in the following window click `export` again. 
+- upload image to `LEAD/assets/images/profiles/NAME-HERE/` :
     - you will need to create a new folder with the name of the new peer. To create a new folder using the github website, you need to create a temporary file, as github doesn't show empty folders. Navigate to LEAD/assets/images/profiles/, click on "add file", and in the filed for the name of the new file, first type the name of the new peer (replacing any blank spaces with a - (meaning a minus)) and type the character / which will create the folder. As name for the new file you can just put "temp" (file should be deleted after the picture is uploaded). 
     - upload the image you just exported into the new folder
     - delete the "temp" file
