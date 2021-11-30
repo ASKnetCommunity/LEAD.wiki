@@ -43,21 +43,17 @@ template of the profile code:
     website: 
     telegram: 
     github: 
+    linkedin: 
     twitter: 
     facebook: 
     instagram: 
     mastodon: 
     wikifab:
     skills:
-      - {name: Web, color: '#fdb157', value: '0%'}
-      - {name: Software, color: '#9473e6', value: '0%'}
-      - {name: Hardware, color: '#bdecf6', value: '0%'}
-      - {name: Community, color: '#ffbcaa', value: '0%'}
-      - {name: Organizational Development, color: '#fdb157', value: '0%'}
-      - {name: Media and Art, color: '#9473e6', value: '0%'}
-      - {name: Data Security, color: '#bdecf6', value: '0%'}
-      - {name: Open Source, color: '#ffbcaa', value: '0%'}
-      - {name: Repair, color: '#fdb157', value: '0%'}
+      - {name: SKILL1, number: 1, qualification: 'QUALIFICATION1'}
+      - {name: SKILL2, number: 2, qualification: 'QUALIFICATION2'}
+      - {name: SKILL3, number: 3, qualification: 'QUALIFICATION3'}
+      - {name: SKILL4, number: 4, qualification: 'QUALIFICATION4'}
     gallery:
       - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
       - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
