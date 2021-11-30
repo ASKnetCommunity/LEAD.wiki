@@ -37,6 +37,7 @@ template of the profile code:
     country: COUNTRY_HERE
     region: REGION_HERE
     hub: HUB_HERE
+    languages: 
     mail: 
     phone: 
     whatsapp: 
