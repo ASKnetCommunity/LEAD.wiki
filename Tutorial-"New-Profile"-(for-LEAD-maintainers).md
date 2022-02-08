@@ -2,14 +2,14 @@
 ## processing by LEAD maintainer
 
 - open the issue containing the new profile data
-- create a new file in LEAD/_profiles/ named "NUMBER-surname-name.md", for example "37-Timm-Wille.md" (NUMBER is a number that is just counted up, referring to the last existing profile file)
+- create a new file in LEAD/_profiles/ named "surname-name.md", for example "Timm-Wille.md"
 - copy the template (see below) into the new file
 - resize and crop image
   - download image from the issue
   - open image in GIMP (you may need to download GIMP, also known as "Gnu Image Manipulation Program")
   - check resolution: go to image > Scale Image. The resolution should be low enough, that the width/height should be maximal ca. 700 pixels (resolution is shown in the window that has opened). If it is too big: 
     - instead of "px", select "percent"
-    - lower the percentage, until width/height (the lower of the two) goes down to ca. 700 pixels. 
+    - lower the percentage, until width/height (the lower of the two) goes down to ca. 1000 pixels. 
     - click "Scale"
   - check if cropping is needed: go to tools > transform tools > crop
     - make sure, in the lower left part of GIMP the option "FIXED  Aspect Ratio" is selected, and the checkbox in front of it is selected
@@ -26,6 +26,7 @@
     - if the contact options "facebook" or "instagram" have the full name instead of the username, look the person up on facebook/instagram and copy the username instead. Otherwise the links on the profile won't work. 
     - --- needs to be updated: --- when copying the information about skills, keep in mind: each skill has it's own line, and it's just necessary to copy the number. If no number or 0 has been given by the peer, nothing needs to be changed. If for example **65** was given, in the respective line the part `value: '0%'}` needs to be changed to `value: '65%'}`
     - when copying the description text, check if it is written in proper markdown (for example, between two paragraphs there always needs to be an empty line, otherwise it is shown as one paragraph without any wordwrap)
+
     
 
 template of the profile code:
@@ -55,10 +56,13 @@ template of the profile code:
       - {name: SKILL2, number: 2, qualification: 'QUALIFICATION2'}
       - {name: SKILL3, number: 3, qualification: 'QUALIFICATION3'}
       - {name: SKILL4, number: 4, qualification: 'QUALIFICATION4'}
+    ---
+    DESCRIPTION_HERE
+
+
+this part can be included below the `skills` block to replace the profile image with a gallery (on the profile page):
+
     gallery:
       - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
       - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
       - url: assets/images/profiles/NAME_HERE/NAME_HERE.jpg
-    ---
-    DESCRIPTION_HERE
-
