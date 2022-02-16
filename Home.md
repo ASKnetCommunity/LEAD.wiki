@@ -5,7 +5,7 @@ Here, you can find tutorials for using the LEAD platform.
 
 **Tutorials for Peers** (aspiring or long-term members of the ASKnet community)
 
-- [New Profile](https://github.com/ASKnetCommunity/LEAD/wiki/Tutorial-%22New-Profile%22-(for-ASKnet-Peers))
+- [New Profile](https://github.com/ASKnetCommunity/LEAD/wiki/Add-New-Profile-(for-new-members))
 - [Change Profile](https://github.com/ASKnetCommunity/LEAD/wiki/Tutorial-%22Change-Profile%22-(for-ASKnet-Peers))
 
 
