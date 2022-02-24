@@ -32,7 +32,7 @@ If you have an account already, fill in your data in (1) and click on "Sign in".
 
 If you don't, click on (2) and follow the instructions. 
 
-![](images/add-new-profile/github-sign-in.jpg)
+![github registration](images/add-new-profile/github-sign-in.jpg)
 
 ### Step 4: Go to form
 
@@ -79,5 +79,5 @@ Please give at least one method of contacting you.
 
 ### Step 9: Submit
 
-Scroll to the bottom of the page and click "Submit new issue"
+Scroll to the bottom of the page and click "Submit new issue".
 
