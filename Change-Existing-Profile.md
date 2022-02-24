@@ -16,7 +16,7 @@ To change your profile, you need an account on the website github.com .
 
 Click on "Sign in to GitHub". 
 
-![sign in to github](images/add-new-profile/github-sign-in-on.jpg | width=30)
+![sign in to github](images/add-new-profile/github-sign-in-on.jpg)
 
 If you have an account already, fill in your data in (1) and click on "Sign in". 
 
