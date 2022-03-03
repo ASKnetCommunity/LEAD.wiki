@@ -12,7 +12,7 @@ Here, you can find tutorials for using the LEAD platform.
 **Tutorials for LEAD Maintainers** (ASKnet members managing the LEAD platform)
 
 - [**Import New Profile**](https://github.com/ASKnetCommunity/LEAD/wiki/Tutorial-%22New-Profile%22-(for-LEAD-maintainers)) (old?)
-- **Export `profiles.csv`**
+- **Export `profiles.csv`** (GitHub action?)
 - **Import Profile Updates**
 - **Change Issue Templates / Add Skill-Sets**
 - Change Meta-Data Presets in Code
