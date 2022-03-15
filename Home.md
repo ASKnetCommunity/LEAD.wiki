@@ -11,7 +11,7 @@ Here, you can find tutorials for using the LEAD platform.
 
 **Tutorials for LEAD Maintainers** (ASKnet members managing the LEAD platform)
 
-- [**Import Profile**](https://github.com/ASKnetCommunity/LEAD/wiki/Tutorial-%22New-Profile%22-(for-LEAD-maintainers)) and Updates (needs update?)
+- [**Import Profile**](https://github.com/ASKnetCommunity/LEAD/wiki/Add-or-update-profile-(for-maintainers)) and Updates (needs update?)
 - **Change Issue Templates / Add Skill-Sets**
 - Change Meta-Data Presets in Code
 - Explanation of the **Git Workflow** (which _changes_ are committed to which _branches_ and how&when are they _merged_) can be found [here (in the wiki of the #ASKnet website)
