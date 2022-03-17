@@ -10,7 +10,7 @@ In Github, open the issue containing the new profile data.
 - create a new file in LEAD/_profiles/ named "surname-name.md", for example "Emile-Exampleton.md"
 ![](images/add-new-profile-maintainer/vsc-new-file.jpg)
 
-- copy the template (see below) into the new file
+- copy the template ([see below](#template-of-the-profile-code)) into the new file
 
 ### Step 3: Process Image (resize and crop)
 - download image from the issue
