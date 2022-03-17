@@ -8,7 +8,7 @@ In Github, open the issue containing the new profile data.
 
 ### Step 2: Create Profile File
 - create a new file in LEAD/_profiles/ named "surname-name.md", for example "Emile-Exampleton.md"
-![](images/add-new-profile-maintainer/vsc-new-file.jpg)
+  ![](images/add-new-profile-maintainer/vsc-new-file.jpg) 
 
 - copy the template ([see below](#template-of-the-profile-code)) into the new file
 
@@ -20,14 +20,17 @@ In Github, open the issue containing the new profile data.
   - go to `tools` > `transform tools` > `crop`
   - make sure in the lower left box of GIMP the option "Fixed *Aspect Ratio*" is selected, and that the checkbox in front of it is selected
   - in the text field below, type `1:1.5` (if it doesn't work, try `1:1,5` with a comma instead of a dot)
-![](images/add-new-profile-maintainer/gimp-aspect-ratio.jpg)
+    ![](images/add-new-profile-maintainer/gimp-aspect-ratio.jpg)
 
   - in the picture itself, drag a box with the mouse. Because we activated the Fixed Aspect Ratio, the box should always be 1.5 times higher than wide. Drag it as big as possible. If the box can go to the full width, but not the full height, you need to decide whether upper parts or lower parts of the image will be cropped, or a bit of both. To do that, move the box by dragging it. Only the parts inside the box will remain. When you are finished, hit the `enter` key. 
   - If the box can go to the full height, but not the full width, it means that the aspect ratio is smaller than `1:1.5` . Normally that means that no cropping is needed. If the image is wider than it is high though, it should be cut to an aspect ratio of `1:1` . 
 - **check resolution:** 
   - The goal of this step is to reduce the file size if possible, so that the LEAD page doesn't use up too much data (relevant for regions where mobile data is expensive).
   - go to `image` > `Scale Image`. The height should be no bigger than 1000px. If it is too big: 
-  - in the field `Height` , type `1000` and press `enter` . (make sure the little chain symbol on the right of the `Width` and `Height` field is active - when you change the height, the width should change as well. )
+  - in the field `Height` , type `1000` and press `enter` . 
+    (make sure the little chain symbol on the right of the `Width` and `Height` field is active - when you change the height, the width should change as well)
+    ![](images/add-new-profile-maintainer/gimp-max-resolution.jpg)
+
   - click "Scale"
 - **save file:** go to `file` > `export as`. As name, choose the name of the person in the profile, replace any blank spaces with a - (meaning a minus), and the ending of the file needs to be `.jpg` . Click `export`, and in the following window click `export` again. 
 
@@ -47,8 +50,8 @@ In Github, open the issue containing the new profile data.
 copy the rest of the information separately from the issue into the new file
 
 - for example, replace `NAME_HERE` with the name of the new LEAD member. 
-- →→→→ Region needs to be in the list of regions
-- →→→→ Hub needs to be in the list of hubs
+- the region needs to be in the official list of regions (list is still work in progress)
+- when copying the name of the hub / organization, check in the existing profiles if the hub is already present in another profile. If that is the case, check that it is spelled in the same way. 
 - **copy the skill data:**
   - The text below "Skill 1" in the issue shall replace `Skill1` in the profile file
   - The text below "Qualifications for Skill 1" in the issue shall replace `QUALIFICATION1` in the profile file
