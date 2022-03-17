@@ -53,9 +53,9 @@ copy the rest of the information separately from the issue into the new file
 - the region needs to be in the official list of regions (list is still work in progress)
 - when copying the name of the hub / organization, check in the existing profiles if the hub is already present in another profile. If that is the case, check that it is spelled in the same way. 
 - **copy the skill data:**
-  - The text below "Skill 1" in the issue shall replace `Skill1` in the profile file
+  - The text below "Skill 1" in the issue shall replace `SKILL1` in the profile file
   - The text below "Qualifications for Skill 1" in the issue shall replace `QUALIFICATION1` in the profile file
-  - Skills must be in the list. If not, copy the name of the skill to the description text and use a skill from the list instead. 
+  - Skills must be in the list (which can be found [here](https://github.com/ASKnetCommunity/LEAD/issues/new?assignees=&labels=Profile&template=new-profile.yml&title=Create+Profile+for+...) below the heading "Skills"). If it is not, copy the text that was provided to the description text and use a skill from the list instead. (Example: member stated "painting" as skill 1. So: copy "painting" to the qualification for skill 1 and write "Media & Art" instead)
   - if markdown needs to be used: (for new lines, images, links etc.)
     - use `\n` to create a new line, to have a new paragraph shown you need two lines → `\n \n` 
     - links and images → markdown tutorial
