@@ -50,6 +50,10 @@ Write your information into the fields. Start with the title, e.g. "Create Profi
 
 Fields with a red star * are mandatory to fill. 
 
+#### Region
+
+You have to choose your region from a list of the official states of the country (if you are in South Sudan or Uganda, more to be added in the future). If you are having difficulty to choose, here you find a [map of the Ugandan regions](https://reliefweb.int/map/uganda/sub-regions-uganda-12-may-2020) and a [map of the South Sudanese regions](https://en.wikipedia.org/wiki/States_of_South_Sudan#10_states_and_three_areas_(2020%E2%80%93Present)). 
+
 ### Step 6: Picture
 
 A profile picture is necessary. In step 1 we assured to have a picture ready. 
