@@ -64,13 +64,15 @@ copy the rest of the information separately from the issue into the new file
 
     - **example:**
 
-        skills:
-          - {name: Hardware & Repair, number: 1, qualification: "
-            Here you find a list of accomplishments: \n 
-            \n 
-            * Diploma in XY [link-text](https://www.example.com) \n
-            * Certificate in XYZ \n
+```
+    skills:
+      - {name: Hardware & Repair, number: 1, qualification: "
+        Here you find a list of accomplishments: \n 
+        \n 
+        * Diploma in XY [link-text](https://www.example.com) \n
+        * Certificate in XYZ \n
         "}
+```
 
   - if less than four skills are in the profile: delete the lines in the profile file that are not used. For example: If three skills are in the profile, delete the line `- {name: SKILL4, number: 4, qualification: "QUALIFICATION4"}` .
 - if the contact options "facebook", "instagram" etc. have the full name instead of the username, look the person up on facebook/instagram and copy the username instead. Otherwise the links on the profile won't work. 
