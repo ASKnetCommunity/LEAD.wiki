@@ -5,6 +5,7 @@
 ## How to navigate
 1. [Add a profile](add-new-profile) | `About #ASKnet` - Main Website - Who we are, values an mission | `GitHub Repository`
 2. Filter and Search - Check out your Peers - [HowTo make good use of the filter and name search](filter-name-search)
+3. [Navigate to profile](navigate-profile)
 ## Contribute
 ### Tutorials for our Peers
 - [HowTo add a profile](add-new-profile)
