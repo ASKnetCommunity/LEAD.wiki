@@ -8,10 +8,10 @@
 3. [Navigate to profile](navigate-profile)
 ## Contribute
 ### Tutorials for our Peers
-- [HowTo add a profile](add-new-profile)
-- [HowTo update a profile](update-profile)
-- [HowTo use the filter and name search](filter-name-search)
-- [HowTo navigate a Profile](navigate-profile)
+- Beginner: [HowTo submit a profile via issue](add-new-profile)
+- Advanced: [HowTo create/update a profile within the repository](update-profile)
+- User: [HowTo use the filter and name search](filter-name-search)
+- User: [HowTo navigate a Profile](navigate-profile)
 
 ### Technical Documentation
 - Specs
