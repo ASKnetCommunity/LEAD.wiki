@@ -1,5 +1,7 @@
 # L.E.A.D - Local Expert Action Directory
 
+(Work in progress ... [Issues](https://github.com/ASKnetCommunity/LEAD/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation))
+
 ![Screenshot of LEAD Homepage](images/screenshot-lead-home.jpg)
 
 ## How to navigate
