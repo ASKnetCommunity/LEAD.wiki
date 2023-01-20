@@ -10,7 +10,7 @@
 3. [Navigate to profile](navigate-profile)
 ## Contribute
 ### Tutorials for our Peers
-- Beginner: [HowTo submit a profile via issue](add-new-profile)
+- Beginner: [HowTo submit new profile](Submit-New-Profile)
 - Advanced: [HowTo create/update a profile within the repository](update-profile)
 - User: [HowTo use the filter and name search](filter-name-search)
 - User: [HowTo navigate a Profile](navigate-profile)
