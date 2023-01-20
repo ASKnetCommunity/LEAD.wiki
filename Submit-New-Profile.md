@@ -1,5 +1,3 @@
-# Add New Profile
-
 Do you want to become part of the Local Experts Action Directory? Then follow the steps below. 
 
 You can use this how-to on a phone or on a computer. 
