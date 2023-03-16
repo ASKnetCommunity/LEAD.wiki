@@ -10,8 +10,8 @@
 
 - Github account 
 
-> **Warning**
-> THIS TUTORIAL IS WORK IN PROGRESS<br/>the part below "Laptop with VSCodium and GIMP" is in good shape, the part "Smartphone and GitHub" is not finished
+
+> :warning: THIS TUTORIAL IS WORK IN PROGRES<br />the part below "Laptop with VSCodium and GIMP" is in good shape, the part "Smartphone and GitHub" is not finished
 
 ## Smartphone and GitHub
 
