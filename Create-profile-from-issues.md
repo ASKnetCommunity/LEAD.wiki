@@ -1,17 +1,13 @@
-
-## Create profile from issues
-
 | Tutorial for device |     |
 | ------------------- | --- |
 | Phone: | :x: |
 | Computer: | :heavy_check_mark: |
 
+> :warning: THIS TUTORIAL IS WORK IN PROGRES<br />the part below "Laptop with VSCodium and GIMP" is in good shape, the part "Smartphone and GitHub" is not finished
+
 ## What do you need
 
 - Github account 
-
-
-> :warning: THIS TUTORIAL IS WORK IN PROGRES<br />the part below "Laptop with VSCodium and GIMP" is in good shape, the part "Smartphone and GitHub" is not finished
 
 ## Smartphone and GitHub
 
