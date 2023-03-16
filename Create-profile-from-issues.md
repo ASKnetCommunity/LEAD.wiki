@@ -1,8 +1,17 @@
 
-## processing of profile by LEAD maintainer
+## Create profile from issues
 
-**THIS ARTICLE IS WORK IN PROGRESS**
-the part below "Laptop with VSCodium and GIMP" is in good shape, the part "Smartphone and GitHub" is not finished
+| Tutorial for device |     |
+| ------------------- | --- |
+| Phone: | :x: |
+| Computer: | :heavy_check_mark: |
+
+## What do you need
+
+- Github account 
+
+> **Warning**
+> THIS TUTORIAL IS WORK IN PROGRESS<br/>the part below "Laptop with VSCodium and GIMP" is in good shape, the part "Smartphone and GitHub" is not finished
 
 ## Smartphone and GitHub
 
