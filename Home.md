@@ -11,6 +11,11 @@
 | 3. | `Navigate to profile` | Click here to go to the detail page of a profile | [**Issue Form to create or update profile**](https://github.com/ASKnetCommunity/LEAD/issues/new?assignees=&labels=Profile&template=new-profile.yml&title=Create+Profile+for+...) | [Create or Update profile in website code](../Create-profile-from-issues) |
 
 ### Technical Documentation
-- Specs
-- [Workflows](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/Git-Workflow) (Git Setup, Pull Requests, Merge Cycle, Local Setup, Content Review, Release)
+- [Specs/Credits](https://github.com/ASKnetCommunity/LEAD/blob/main/README.md#credits)
+- Workflows
+  - [Git-Workflow](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/Git-Workflow)
+  - [Pull Requests](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/Pull-Request)
+  - [Local development](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/development)
+  - Content Review
+  - [Releases](https://github.com/ASKnetCommunity/LEAD/releases)
 - References
